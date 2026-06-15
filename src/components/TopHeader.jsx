@@ -265,6 +265,7 @@ export default defineComponent({
 
                                     <div className="cursor-pointer transition-all duration-500 hover:scale-115 hover:rotate-90 hover:drop-shadow-[0_0_8px_rgba(153,102,255,0.6)]">
                                         <ChipIcon />
+                                        
                                     </div>
                                 </div>
                                 <div className="flex items-center gap-4">
